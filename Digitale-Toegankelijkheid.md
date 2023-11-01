@@ -18,17 +18,27 @@ designing for the deaf(kan iedereen gebruiken)
 
 -gebruik kopjes en subkopjes
 -korte zinnen
-- opsommingen eind
-- makkelijke eenvoudige taal
+-opsommingen eind
+-makkelijke eenvoudige taal
 -eerst je punt daarna uitleg
 -schrijf actieve vorm
 -visuele inhoud 
-- wit ruimte
+-wit ruimte
 -simpele taal
 
 verschil ondertiteling en CC
 ondertiteling NL-->ENG
 CC-->  geluid zit erbij "deur gaat dicht" "Spannend muziekje" 
 Doven zijn laaggeletterd want gebarentaal is anders dan NL 
+
+**Design Thinking**
+inleven heeft geen nut, daadwerkelijk iemand met een beperking moet dit doen
+probleem definieren---> probleem oplossen 
+prototype 
+test
+
+vraag niet aan maar met ons SAMEN ontwerpen
+
+
 
 
