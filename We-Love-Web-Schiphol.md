@@ -9,3 +9,15 @@ elk mens heeft beperkingen:
 -cognitief
 -moe
 -ouderdom
+
+hoe kan je dit voorkomen/helpen
+-correcte HTML
+- koppen structuur h1 tm h6 goede volgorde
+- focus styles
+- kleur contast moet echt goed zijn
+- samen doen met mensen met een beperking
+
+Hulptooles
+-pagespeed insights
+- development toolbar
+-tanaguru contrast finder
