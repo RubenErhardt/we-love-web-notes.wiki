@@ -10,7 +10,7 @@ Tip: Hou het simpel, geen afleiding.
 
 **Inclusive Design**
 -zijn 2 verschillende soorten doof, slechthorend doof en medish doof. 
-- Nederlands en nederlandse gebaren taal is anders 
+-Nederlands en nederlandse gebaren taal is anders 
 
 doven communiceren in een andere taal
 
