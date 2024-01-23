@@ -3,7 +3,9 @@ Fenna de Wilde, een creatieve front-end developer, heeft twee jaar gewerkt bij B
 Hoewel toegankelijkheid geen vereiste is, hecht Fenna er wel veel waarde aan. Ze richt zich specifiek op motorische beperkingen, screenreaders en visuele feedback om haar project voor een breed publiek toegankelijk te maken.
 
 
-Om consistentie te waarborgen, vermijdt Fenna het gebruik van verschillende stijlen voor focus en hover. ![image0](https://github.com/RubenErhardt/we-love-web-notes/assets/144007147/e3a6b4e0-35d9-495a-867f-2127532570e8)
+Om consistentie te waarborgen, vermijdt Fenna het gebruik van verschillende stijlen voor focus en hover.
+
+<img src="https://github.com/RubenErhardt/we-love-web-notes/assets/144007147/e3a6b4e0-35d9-495a-867f-2127532570e8" width="300">
 
 Ze maakt gebruik van ARIA-attributen, waaronder aria-label, om een verscheidenheid aan gebruikers de juiste informatie te verschaffen. Ze implementeert modals om te voorkomen dat gebruikers per ongeluk op verkeerde plaatsen belanden, waarbij de focus wordt verplaatst naar HTML-dialog-elementen.
 
