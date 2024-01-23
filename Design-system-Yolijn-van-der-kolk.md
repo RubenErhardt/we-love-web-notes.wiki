@@ -1,0 +1,5 @@
+Sanoma Learning of NLDesignSystem.nl hebben een soort handleiding voor hoe hun websites of apps eruit moeten zien. Het is een soort regelsysteem dat ervoor zorgt dat alles er consistent en herkenbaar uitziet, zelfs als verschillende mensen aan verschillende delen werken.
+
+Bij het schrijven van de code (CSS), vinden ze het belangrijk om duidelijke namen te gebruiken. E Ze gebruiken BEM om de namen te organiseren, zodat het makkelijk is om te begrijpen welk deel van de website of app ze vertegenwoordigen.
+
+Als ze kleuren, lettertypen of andere dingen moeten kiezen, hebben ze een soort lijst met benamingen die ze volgen. Bijvoorbeeld, als ze de hoofdkleur van het merk willen gebruiken, kunnen ze een token gebruiken zoals "Brand Color Red 500". Ook gebruiken ze tokens zoals "Common Feedback.Invalid.Color" en "Component Textbox.Invalid.Border-Color" om ervoor te zorgen dat kleuren op een consistente manier worden gebruikt, bijvoorbeeld voor foutmeldingen in formulieren. Het helpt allemaal om ervoor te zorgen dat alles er goed uitziet en werkt zoals bedoeld.
